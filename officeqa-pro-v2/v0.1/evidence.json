@@ -1,0 +1,11 @@
+{
+ "benchmark": "OfficeQA Pro V2",
+ "questions": 90,
+ "official_score": 68,
+ "grader": "official reward.py @ 7b9a3c154ef9",
+ "grader_sha256": "0d91698c87df6d889339aac36f63ae0966607f169890b0bf8b472b26bfe8138f",
+ "blind": true,
+ "one_seed_per_question": true,
+ "version": "0.1",
+ "harness_hash_verified_after_run": true
+}

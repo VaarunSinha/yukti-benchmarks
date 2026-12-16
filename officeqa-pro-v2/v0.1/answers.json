@@ -1,0 +1,452 @@
+[
+ {
+  "qid": 0,
+  "answer": "[Massachusetts, 0.866]",
+  "correct": true
+ },
+ {
+  "qid": 1,
+  "answer": "7046001.98",
+  "correct": true
+ },
+ {
+  "qid": 2,
+  "answer": "[21.58]",
+  "correct": true
+ },
+ {
+  "qid": 3,
+  "answer": "9.68",
+  "correct": true
+ },
+ {
+  "qid": 4,
+  "answer": "[0.50, 1.6324]",
+  "correct": true
+ },
+ {
+  "qid": 5,
+  "answer": "[45.87, 0.8986]",
+  "correct": true
+ },
+ {
+  "qid": 6,
+  "answer": "2.04",
+  "correct": true
+ },
+ {
+  "qid": 7,
+  "answer": "61413.22",
+  "correct": true
+ },
+ {
+  "qid": 8,
+  "answer": "3.27",
+  "correct": true
+ },
+ {
+  "qid": 9,
+  "answer": "3.82",
+  "correct": true
+ },
+ {
+  "qid": 10,
+  "answer": "0.1346",
+  "correct": true
+ },
+ {
+  "qid": 11,
+  "answer": "[5, 56.30%]",
+  "correct": true
+ },
+ {
+  "qid": 12,
+  "answer": "35.46%",
+  "correct": true
+ },
+ {
+  "qid": 13,
+  "answer": "60%",
+  "correct": true
+ },
+ {
+  "qid": 14,
+  "answer": "[2000, 2948, 3160]",
+  "correct": true
+ },
+ {
+  "qid": 15,
+  "answer": "-24.32%",
+  "correct": true
+ },
+ {
+  "qid": 16,
+  "answer": "[13]",
+  "correct": true
+ },
+ {
+  "qid": 17,
+  "answer": "2.45",
+  "correct": true
+ },
+ {
+  "qid": 18,
+  "answer": "2.0302",
+  "correct": true
+ },
+ {
+  "qid": 19,
+  "answer": "[1865, 1.75]",
+  "correct": true
+ },
+ {
+  "qid": 20,
+  "answer": "18.67%",
+  "correct": true
+ },
+ {
+  "qid": 21,
+  "answer": "20.00%",
+  "correct": true
+ },
+ {
+  "qid": 22,
+  "answer": "[59.20, 8.09]",
+  "correct": true
+ },
+ {
+  "qid": 23,
+  "answer": "[8, 18.37%]",
+  "correct": true
+ },
+ {
+  "qid": 24,
+  "answer": "[1.0087]",
+  "correct": true
+ },
+ {
+  "qid": 25,
+  "answer": "3.5537",
+  "correct": true
+ },
+ {
+  "qid": 26,
+  "answer": "1.229%",
+  "correct": true
+ },
+ {
+  "qid": 27,
+  "answer": "6.953",
+  "correct": false
+ },
+ {
+  "qid": 28,
+  "answer": "0.1333",
+  "correct": true
+ },
+ {
+  "qid": 29,
+  "answer": "-0.3423",
+  "correct": true
+ },
+ {
+  "qid": 30,
+  "answer": "[208.37%, -156.34%, 124.88%]",
+  "correct": false
+ },
+ {
+  "qid": 31,
+  "answer": "[90.38%, 89.78%, 90.91%, 91.40%]",
+  "correct": true
+ },
+ {
+  "qid": 32,
+  "answer": "[8, 152260]",
+  "correct": true
+ },
+ {
+  "qid": 33,
+  "answer": "[1971, 8.27]",
+  "correct": true
+ },
+ {
+  "qid": 34,
+  "answer": "[35.59, 1972]",
+  "correct": true
+ },
+ {
+  "qid": 35,
+  "answer": "[1979, 0.7865]",
+  "correct": true
+ },
+ {
+  "qid": 36,
+  "answer": "[25201.61]",
+  "correct": false
+ },
+ {
+  "qid": 37,
+  "answer": "1.4507",
+  "correct": true
+ },
+ {
+  "qid": 38,
+  "answer": "-34.95%",
+  "correct": false
+ },
+ {
+  "qid": 39,
+  "answer": "3.126",
+  "correct": true
+ },
+ {
+  "qid": 40,
+  "answer": "[-0.9893, -0.3471, 0.9239, -1.9892, 2.0783]",
+  "correct": true
+ },
+ {
+  "qid": 41,
+  "answer": "[-0.032, 2.099]",
+  "correct": true
+ },
+ {
+  "qid": 42,
+  "answer": "[8.34, 12.35, 20.94]",
+  "correct": false
+ },
+ {
+  "qid": 43,
+  "answer": "-0.634188",
+  "correct": true
+ },
+ {
+  "qid": 44,
+  "answer": "[224.267, 57.391]",
+  "correct": true
+ },
+ {
+  "qid": 45,
+  "answer": "558468.08",
+  "correct": true
+ },
+ {
+  "qid": 46,
+  "answer": "6",
+  "correct": false
+ },
+ {
+  "qid": 47,
+  "answer": "49.64%",
+  "correct": true
+ },
+ {
+  "qid": 48,
+  "answer": "55.77%",
+  "correct": true
+ },
+ {
+  "qid": 49,
+  "answer": "3.40",
+  "correct": true
+ },
+ {
+  "qid": 50,
+  "answer": "0.6991",
+  "correct": false
+ },
+ {
+  "qid": 51,
+  "answer": "99.7439%",
+  "correct": false
+ },
+ {
+  "qid": 52,
+  "answer": "63370",
+  "correct": false
+ },
+ {
+  "qid": 53,
+  "answer": "2014",
+  "correct": true
+ },
+ {
+  "qid": 54,
+  "answer": "2019",
+  "correct": false
+ },
+ {
+  "qid": 55,
+  "answer": "5",
+  "correct": true
+ },
+ {
+  "qid": 56,
+  "answer": "0.9492",
+  "correct": true
+ },
+ {
+  "qid": 57,
+  "answer": "11370119.53",
+  "correct": false
+ },
+ {
+  "qid": 58,
+  "answer": "[1927, 400.00]",
+  "correct": false
+ },
+ {
+  "qid": 59,
+  "answer": "2687743.140",
+  "correct": false
+ },
+ {
+  "qid": 60,
+  "answer": "0.49",
+  "correct": true
+ },
+ {
+  "qid": 61,
+  "answer": "[0.6931]",
+  "correct": true
+ },
+ {
+  "qid": 62,
+  "answer": "79.73%",
+  "correct": true
+ },
+ {
+  "qid": 63,
+  "answer": "16.924",
+  "correct": true
+ },
+ {
+  "qid": 64,
+  "answer": "[16101, 16781, 15743, 16143, 14837, 12126, 11105, 10602, 14327, 15094]",
+  "correct": true
+ },
+ {
+  "qid": 65,
+  "answer": "23084302866",
+  "correct": false
+ },
+ {
+  "qid": 66,
+  "answer": "54.858",
+  "correct": true
+ },
+ {
+  "qid": 67,
+  "answer": "142333.96",
+  "correct": true
+ },
+ {
+  "qid": 68,
+  "answer": "1186678",
+  "correct": true
+ },
+ {
+  "qid": 69,
+  "answer": "[4.9893, 1.7862, 0.9999, 7.1742, 1.1766, 1.1488]",
+  "correct": false
+ },
+ {
+  "qid": 70,
+  "answer": "0.4636",
+  "correct": true
+ },
+ {
+  "qid": 71,
+  "answer": "294407.50",
+  "correct": true
+ },
+ {
+  "qid": 72,
+  "answer": "[22.09, -5.08, -5.85, 15.58]",
+  "correct": true
+ },
+ {
+  "qid": 73,
+  "answer": "97.52%",
+  "correct": true
+ },
+ {
+  "qid": 74,
+  "answer": "39.02%",
+  "correct": false
+ },
+ {
+  "qid": 75,
+  "answer": "229.8",
+  "correct": false
+ },
+ {
+  "qid": 76,
+  "answer": "11935.30",
+  "correct": true
+ },
+ {
+  "qid": 77,
+  "answer": "",
+  "correct": false
+ },
+ {
+  "qid": 78,
+  "answer": "-9893712.48",
+  "correct": true
+ },
+ {
+  "qid": 79,
+  "answer": "2.1878",
+  "correct": true
+ },
+ {
+  "qid": 80,
+  "answer": "0.1151",
+  "correct": true
+ },
+ {
+  "qid": 81,
+  "answer": "",
+  "correct": false
+ },
+ {
+  "qid": 82,
+  "answer": "1.3067",
+  "correct": false
+ },
+ {
+  "qid": 83,
+  "answer": "8.44%",
+  "correct": false
+ },
+ {
+  "qid": 84,
+  "answer": "0.1488",
+  "correct": false
+ },
+ {
+  "qid": 85,
+  "answer": "-0.6525",
+  "correct": true
+ },
+ {
+  "qid": 86,
+  "answer": "0.7421",
+  "correct": true
+ },
+ {
+  "qid": 87,
+  "answer": "1.207",
+  "correct": true
+ },
+ {
+  "qid": 88,
+  "answer": "-55649725",
+  "correct": true
+ },
+ {
+  "qid": 89,
+  "answer": "-1050.84",
+  "correct": true
+ }
+]
