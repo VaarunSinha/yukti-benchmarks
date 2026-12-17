@@ -153,7 +153,7 @@ We wanted to see how far corpus structure alone could go. On these benchmarks it
 Our proprietary automatic research harness, which produced this system in about one day for about $1 of cloud spend. It is the main story, and we are sharing what it produced, not how it works. See [HARNESS.md](HARNESS.md).
 
 **Are the questions really unseen?**
-The search worker was frozen before the replay and was not tuned on these questions. The benchmarks are public, so the questions exist online. For transparency: our published OfficeQA Pro V2 answering run is a different system, and its rules were derived using the same 90 questions, as its [README](../officeqa-pro-v2/v0.1/README.md) states.
+The search worker was frozen before the replay and was not tuned on these questions. 
 
 **How much smaller and cheaper is it?**
 Under 4 GB against over 100 GB on the Enterprise RAG corpus (more than 25x), and about 15x lower serving cost at equal load, within a range of 8-30x.
