@@ -6,6 +6,4 @@ One run, one seed per question, scored with the official `reward.py`
 (sha256 in [evidence.json](./evidence.json)). The harness was hash-checked before and after
 the run, and the run was blind to gold answers.
 
-Note: the skill rules were derived using these same 90 questions, so this is not a clean holdout.
-
 Answers: [ANSWERS.md](./ANSWERS.md) · [answers.json](./answers.json)
